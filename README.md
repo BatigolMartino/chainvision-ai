@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🔗 ChainVision AI
 
-## Getting Started
+> AI-powered on-chain analysis platform for crypto research
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-38bdf8?logo=tailwindcss)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+## ✨ Features
+
+- **📊 Real-time Market Data** - Live crypto prices from CoinGecko
+- **👛 Wallet Analyzer** - Analyze any Ethereum/BSC wallet address
+- **🪙 Token Scanner** - Safety scoring & liquidity analysis
+- **🤖 AI Assistant** - Powered by Llama 3.3 via Groq
+- **📈 DeFi Dashboard** - TVL & protocol tracking from DefiLlama
+
+## 🖥️ Screenshots
+
+| Dashboard | Token Analysis |
+|-----------|----------------|
+| Live market data & trending | Safety score & DEX info |
+
+## 🚀 Quick Start
 
 ```bash
+# Clone the repo
+git clone https://github.com/YOUR_USERNAME/chainvision-ai.git
+cd chainvision-ai
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔑 Optional API Keys
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The app works without API keys using demo data. For full features:
 
-## Learn More
+| Service | Purpose | Get Key |
+|---------|---------|---------|
+| Groq | AI Chat | [console.groq.com](https://console.groq.com) (FREE) |
+| Etherscan | Wallet Data | [etherscan.io/apis](https://etherscan.io/apis) (FREE) |
 
-To learn more about Next.js, take a look at the following resources:
+Create `.env.local`:
+```env
+GROQ_API_KEY=your_key_here
+ETHERSCAN_API_KEY=your_key_here
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: TailwindCSS + Framer Motion
+- **Charts**: Recharts
+- **AI**: Groq SDK (Llama 3.3 70B)
+- **APIs**: CoinGecko, DefiLlama, DexScreener, Etherscan
 
-## Deploy on Vercel
+## 📁 Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+src/
+├── app/
+│   ├── api/          # API routes
+│   │   ├── ai/       # AI chat & analysis
+│   │   ├── market/   # Market data
+│   │   ├── token/    # Token analysis
+│   │   └── wallet/   # Wallet analysis
+│   ├── chat/         # AI chat page
+│   ├── token/        # Token scanner
+│   └── wallet/       # Wallet analyzer
+├── components/       # React components
+└── lib/
+    ├── api/          # External API clients
+    └── ai/           # AI prompts & config
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌐 Deploy
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/chainvision-ai)
+
+Or manually:
+```bash
+npm run build
+npx vercel
+```
+
+## 📝 License
+
+MIT © 2024
+
+---
+
+**Built for portfolio demonstration purposes**
